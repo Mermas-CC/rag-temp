@@ -1,0 +1,46 @@
+[
+    {
+        "question": "Cuántas veces al año se hace el proceso de admisión",
+        "answer": "El contexto proporcionado no especifica cuántas veces al año se realiza el proceso de admisión. Solo indica lo que implica la participación del postulante en dicho proceso.",
+        "contexts": [
+            "La participación del postulante en el Proceso Admisión, significa la total aceptación y sujeción \nal presente reglamento.",
+            "La participación del postulante en el Proceso Admisión, significa la total aceptación y sujeción \nal presente reglamento.",
+            "La participación del postulante en el Proceso Admisión, significa la total aceptación y sujeción \nal presente reglamento.",
+            "La participación del postulante en el Proceso Admisión, significa la total aceptación y sujeción \nal presente reglamento."
+        ],
+        "ground_truth": "La Universidad realiza su proceso de admisión dos veces al año conforme al calendario académico anual de la UNAM, aprobado por la Comisión Organizadora."
+    },
+    {
+        "question": "Cuántas veces al año se hace el examen de admisión en UNAM?",
+        "answer": "El contexto proporcionado no especifica cuántas veces al año se realiza el examen de admisión en la UNAM. Solo indica dónde deben rendir el examen los postulantes (sede Moquegua o filial Ilo).",
+        "contexts": [
+            "Así mismo los postulantes deberán rendir su examen de admisión en la sede Moquegua o filial \nIlo, de acuerdo a donde se encuentre ubicada la escuela profesional.",
+            "Así mismo los postulantes deberán rendir su examen de admisión en la sede Moquegua o filial \nIlo, de acuerdo a donde se encuentre ubicada la escuela profesional.",
+            "Así mismo los postulantes deberán rendir su examen de admisión en la sede Moquegua o filial \nIlo, de acuerdo a donde se encuentre ubicada la escuela profesional.",
+            "Así mismo los postulantes deberán rendir su examen de admisión en la sede Moquegua o filial \nIlo, de acuerdo a donde se encuentre ubicada la escuela profesional."
+        ],
+        "ground_truth": "La Universidad realiza su proceso de admisión dos veces al año conforme al calendario académico anual de la UNAM, aprobado por la Comisión Organizadora."
+    },
+    {
+        "question": "cuantos examenes hay en la unam por año",
+        "answer": "El contexto menciona tres modalidades de examen: CEPREUNAM, EXAMEN EXTRAORDINARIO y EXAMEN ORDINARIO.\n\nSin embargo, el texto no especifica cuántos exámenes se realizan por año. Solo indica las modalidades disponibles y la posibilidad de inscribirse al Examen Ordinario si no se obtiene vacante por las otras dos.",
+        "contexts": [
+            "Los postulantes que no alcancen vacante, ya sea por la modalidad del CEPREUNAM o por la \nmodalidad del EXAMEN EXTRAORDINARIO, pueden inscribirse al proceso de EXAMEN ORDINARIO de \nacuerdo al cronograma indicado en la página web.",
+            "Los postulantes que no alcancen vacante, ya sea por la modalidad del CEPREUNAM o por la \nmodalidad del EXAMEN EXTRAORDINARIO, pueden inscribirse al proceso de EXAMEN ORDINARIO de \nacuerdo al cronograma indicado en la página web.",
+            "Los postulantes que no alcancen vacante, ya sea por la modalidad del CEPREUNAM o por la \nmodalidad del EXAMEN EXTRAORDINARIO, pueden inscribirse al proceso de EXAMEN ORDINARIO de \nacuerdo al cronograma indicado en la página web.",
+            "Los postulantes que no alcancen vacante, ya sea por la modalidad del CEPREUNAM o por la \nmodalidad del EXAMEN EXTRAORDINARIO, pueden inscribirse al proceso de EXAMEN ORDINARIO de \nacuerdo al cronograma indicado en la página web."
+        ],
+        "ground_truth": "La Universidad realiza su proceso de admisión dos veces al año conforme al calendario académico anual de la UNAM, aprobado por la Comisión Organizadora."
+    },
+    {
+        "question": "hay examen a mitad del año en la UNAM",
+        "answer": "Basándose únicamente en el contexto proporcionado, no hay información sobre si hay un examen a mitad de año en la UNAM. El texto solo menciona las modalidades de vacantes CEPRE UNAM, EXTRAORDINARIO y EXAMEN ORDINARIO.",
+        "contexts": [
+            "En caso de no coberturar las vacantes asignadas en las modalidades CEPRE UNAM y/o \nEXTRAORDINARIO, serán incrementadas a las vacantes  del EXAMEN ORDINARIO.",
+            "En caso de no coberturar las vacantes asignadas en las modalidades CEPRE UNAM y/o \nEXTRAORDINARIO, serán incrementadas a las vacantes  del EXAMEN ORDINARIO.",
+            "En caso de no coberturar las vacantes asignadas en las modalidades CEPRE UNAM y/o \nEXTRAORDINARIO, serán incrementadas a las vacantes  del EXAMEN ORDINARIO.",
+            "En caso de no coberturar las vacantes asignadas en las modalidades CEPRE UNAM y/o \nEXTRAORDINARIO, serán incrementadas a las vacantes  del EXAMEN ORDINARIO."
+        ],
+        "ground_truth": "La Universidad realiza su proceso de admisión dos veces al año conforme al calendario académico anual de la UNAM, aprobado por la Comisión Organizadora."
+    }
+]
